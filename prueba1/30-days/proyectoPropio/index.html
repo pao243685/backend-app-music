@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Arte de Chicago — Inicio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <h1>Arte de Chicago</h1>
+  <img src="Art_Institute_of_Chicago_logo.svg.png" alt="Logo">
+  <div class="nav-buttons">
+    <button id="search-open">Buscar obra</button>
+  </div>
+</nav>
+
+<section>
+  <h2>Obras destacadas</h2>
+  <div class="gallery" id="destac-gallery"></div>
+</section>
+
+
+<div class="modal" id="search-modal">
+  <div class="modal-content">
+    <h3>Filtros de búsqueda</h3>
+    <input id="q" type="text" placeholder="Título o artista">
+    <button class="search-btn" id="search-btn">Buscar</button>
+    <div class="technique-buttons">
+      <h1>Por técnica</h1>
+      <button id="search-paintings">Pinturas</button>
+      <button id="search-sculptures">Esculturas</button>
+      <button id="search-prints">Textiles</button>
+      <button id="search-drawings">Dibujo</button>
+      <button id="search-photography">Fotografía</button>
+   </div>
+    
+    <button id="close-modal" style="background:#9b2020;">Cerrar</button>
+  </div>
+</div>
+
+<div class="gallery" id="search-results"></div>
+
+<script type="module" src="main.js"></script>
+<script type="module" src="buscador.js"></script>
+</body>
+</html>
